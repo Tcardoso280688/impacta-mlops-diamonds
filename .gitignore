@@ -1,0 +1,10 @@
+.venv/
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Modelos/artefatos locais
+models/*.joblib
+models/*.pkl
